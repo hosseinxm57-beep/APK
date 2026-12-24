@@ -1,9 +1,9 @@
 {
-  "latestVersion": "1.5",
-  "latestVersionCode": 150,
-  "apkUrl": "https://github.com/hosseinxm57-beep/APK/releases/download/v1.5/Warfront-v1.5.apk",
-  "sha256": "182e5aee497af86f760f5348f1fa2d3ce15567f6ce449025f22b422dddac1d3a",
-  "size": 204631191,
-  "releaseUrl": "https://github.com/hosseinxm57-beep/APK/releases/tag/v1.5",
-  "notes": "Warfront 1.5: era modes open one map with every country (flags + Persian names), tap a country, 10 seconds to change pick, then start. Clean background, bigger readable text, Updates section, new icon, empty ad spaces removed, team BXR. / وارفرانت ۱.۵: حالت‌های تاریخی با یک نقشه و همه‌ی کشورها، انتخاب کشور و ۱۰ ثانیه برای عوض کردن، پس‌زمینه‌ی تمیز، نوشته‌های خوانا، بخش به‌روزرسانی‌ها، آیکون جدید، حذف جاهای خالی تبلیغ، تیم BXR."
+  "latestVersion": "1.6",
+  "latestVersionCode": 160,
+  "apkUrl": "https://github.com/hosseinxm57-beep/APK/releases/download/v1.6/Warfront-v1.6.apk",
+  "sha256": "e5a1952def2f98571f9bc733de5796698200780d4cba7263c588a6aeb7493159",
+  "size": 204647575,
+  "releaseUrl": "https://github.com/hosseinxm57-beep/APK/releases/tag/v1.6",
+  "notes": "Warfront 1.6: Settings shows current version with a Check for Update button, plus a big make-landscape button. / وارفرانت ۱.۶: تو تنظیمات نسخه فعلی و دکمه چک کردن آپدیت اومد، با دکمه بزرگ افقی کردن بازی. تیم BXR."
 }
