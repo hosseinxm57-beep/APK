@@ -124,11 +124,23 @@ cd android-app
 
 ## 📜 License / مجوز
 
-Based on OpenFront: source code under **AGPL-3.0** (see [LICENSE](LICENSE)), assets under **CC BY-SA 4.0** (see [LICENSE-ASSETS](LICENSE-ASSETS)). Copyright notices of OpenFront and contributors are preserved. Distributed APKs offer the corresponding source.
+**Copyright © 2026 Team BXR. All rights reserved.**
+Creator / سازنده: **Hossein xrmee (حسین ایکسارمی)** — programmer of the whole project. Team BXR is a 3-person team.
+
+<div dir="rtl">
+
+نام «Warfront / وارفرانت»، نام و نشان «Team BXR / تیم BXR»، لوگو و آیکون وارفرانت و محتوای اصلی تیم BXR متعلق به تیم BXR است و همه حقوقش محفوظ است. بدون اجازه‌ی کتبی تیم BXR کپی نکنید و به اسم خودتان منتشر نکنید.
+
+</div>
+
+The Warfront name, Team BXR name/mark, Warfront logo/icon and Team BXR's original Warfront content belong to Team BXR, all rights reserved. Do not copy them or publish them under your own name without written permission from Team BXR. See [COPYRIGHT.md](COPYRIGHT.md).
+
+Based on OpenFront: OpenFront source code remains under **AGPL-3.0** (see [LICENSE](LICENSE)), OpenFront assets under **CC BY-SA 4.0** (see [LICENSE-ASSETS](LICENSE-ASSETS)). Copyright notices of OpenFront and contributors are preserved, and distributed APKs offer the corresponding source under the AGPL. The Team BXR notice above does not remove those licences.
 
 ## 🚀 Releases
 
-- **v1.7** (latest) — simpler OpenFront-like GUI, background picture removed so text is easy to read, background is one plain soft colour (not too bright) in light and dark mode, stronger readable text, calmer buttons. Keeps v1.6 Check for Update + landscape buttons. / ظاهر ساده‌تر مثل OpenFront، عکس پس‌زمینه حذف شد تا نوشته‌ها خوانا بشن، پس‌زمینه ساده و ملایم و نه خیلی روشن، نوشته‌های خواناتر. دکمه چک آپدیت و افقی کردن نسخه ۱.۶ سر جاشه. Download: [Warfront-v1.7.apk](https://github.com/hosseinxm57-beep/APK/releases/download/v1.7/Warfront-v1.7.apk). Installs over v1.6/v1.5/v1.0 as an in-app update.
+- **v1.8** (latest) — username change is free/local, no store prompt; audit fixes (multiplayer version check, rotation, Bluetooth/WiFi cap); © Team BXR copyright notice. / تغییر نام کاربری رایگان شد، دیگه فروشگاه نمی‌خواد؛ رفع باگ‌ها؛ اطلاعیه کپی‌رایت تیم BXR. Download: [Warfront-v1.8.apk](https://github.com/hosseinxm57-beep/APK/releases/download/v1.8/Warfront-v1.8.apk). Installs over v1.7/v1.6/v1.5/v1.0 as an in-app update.
+- **v1.7** — simpler OpenFront-like GUI, background picture removed so text is easy to read, background is one plain soft colour (not too bright) in light and dark mode, stronger readable text, calmer buttons. Keeps v1.6 Check for Update + landscape buttons. / ظاهر ساده‌تر مثل OpenFront، عکس پس‌زمینه حذف شد تا نوشته‌ها خوانا بشن، پس‌زمینه ساده و ملایم و نه خیلی روشن، نوشته‌های خواناتر. دکمه چک آپدیت و افقی کردن نسخه ۱.۶ سر جاشه. Download: [Warfront-v1.7.apk](https://github.com/hosseinxm57-beep/APK/releases/download/v1.7/Warfront-v1.7.apk). Installs over v1.6/v1.5/v1.0 as an in-app update.
 - **v1.6** — Settings shows current version with a Check for Update button, plus a big make-landscape (horizontal) button. / تنظیمات نسخه فعلی و دکمه چک کردن آپدیت و دکمه بزرگ افقی کردن بازی. Download: [Warfront-v1.6.apk](https://github.com/hosseinxm57-beep/APK/releases/download/v1.6/Warfront-v1.6.apk). Installs over v1.5/v1.0 as an in-app update.
 - **v1.5** — simple OpenFront-style GUI, readable text, clean background, new icon, updates section, © Team BXR. Download: [Warfront-v1.5.apk](https://github.com/hosseinxm57-beep/APK/releases/download/v1.5/Warfront-v1.5.apk). Installs over v1.0; v1.0 shows it as an in-app update.
 - **v1.0** — first Warfront release: historical eras, modern mode, 12 weapon fields, dark mode + full settings, separate Bluetooth/WiFi multiplayer mode, in-app GitHub update check.
