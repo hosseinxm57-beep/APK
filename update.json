@@ -1,9 +1,9 @@
 {
-  "latestVersion": "1.9",
-  "latestVersionCode": 190,
-  "apkUrl": "https://github.com/hosseinxm57-beep/APK/releases/download/v1.9/Warfront-v1.9.apk",
-  "sha256": "66f9f4b9f387f559377f58ce533db07cb17f7a18ba48b4c71c8e8f8bbdff9ffe",
-  "size": 221041642,
-  "releaseUrl": "https://github.com/hosseinxm57-beep/APK/releases/tag/v1.9",
-  "notes": "Warfront 1.9 owner panel. Old versions update directly to latest."
+  "latestVersion": "2.0",
+  "latestVersionCode": 200,
+  "apkUrl": "https://github.com/hosseinxm57-beep/APK/releases/download/v2.0/Warfront-v2.0.apk",
+  "sha256": "092c54170c1734d2da05448353a9dfe5a394edf0b3fd6797a6fb20c0299b0ec0",
+  "size": 182865181,
+  "releaseUrl": "https://github.com/hosseinxm57-beep/APK/releases/tag/v2.0",
+  "notes": "Warfront 2.0: map shows only era flags (no country names), accurate terrain colours (green/desert/snow) with blue water, pretty Vazirmatn Persian font, جنگ سرد (دوئل), دوران مدرن."
 }
