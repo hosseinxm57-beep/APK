@@ -1,0 +1,21 @@
+name: Release v1.5
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download APK from Filebin
+        run: |
+          curl -L --fail --retry 3 -o Warfront-v1.5.apk "https://filebin.net/warfront15x1798095220/Warfront-v1.5.bin"
+          ls -lh Warfront-v1.5.apk
+          file Warfront-v1.5.apk
+          python3 -c "import zipfile; z=zipfile.ZipFile('Warfront-v1.5.apk'); print(z.namelist()[:10])"
+      - name: Create release v1.5
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.5
+          name: v1.5
+          files: Warfront-v1.5.apk
