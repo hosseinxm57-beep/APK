@@ -1,0 +1,30 @@
+name: Release Warfront v2.0
+
+on:
+  push:
+    paths:
+      - ".github/workflows/release-v20.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download APK
+        run: |
+          curl -L --fail --retry 3 -o Warfront-v2.0.apk "https://filebin.net/warfront20x1798113716/Warfront-v2.0.bin"
+          ls -lh Warfront-v2.0.apk
+          echo "092c54170c1734d2da05448353a9dfe5a394edf0b3fd6797a6fb20c0299b0ec0  Warfront-v2.0.apk" | sha256sum -c -
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cat > notes.md <<'EOF'
+          Warfront v2.0
+
+          نسخه‌های قدیمی مستقیم به آخرین نسخه به‌روزرسانی می‌شوند.
+          EOF
+          gh release create v2.0 Warfront-v2.0.apk --repo "$GITHUB_REPOSITORY" --title "Warfront v2.0" --notes-file notes.md --latest
