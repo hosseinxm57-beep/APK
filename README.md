@@ -50,7 +50,7 @@ What we are proudest of is the realism — we made Warfront very close to realit
 - **OpenFront (main mode)** — the original mode, untouched.
 - **WWI — جنگ جهانی اول** (1914, 56 controllers, era borders & flags)
 - **WWII — جنگ جهانی دوم** (1941, 66 controllers)
-- **Cold War duel — جنگ سرد** (1985, USA vs USSR)
+- **Cold War (Duel) — جنگ سرد (دوئل)** (1985, USA vs USSR)
 - **Achaemenid Empire — هخامنشی** (500 BCE, empire at its greatest extent)
 - **Modern era — دوران مدرن** (present day, 258 controllers, 9 nuclear states, atomic bombs)
 
@@ -139,7 +139,8 @@ Based on OpenFront: OpenFront source code remains under **AGPL-3.0** (see [LICEN
 
 ## 🚀 Releases
 
-- **v1.9** (latest) — owner panel with blue tick; old versions (including v1.0) update directly to the latest version in-app. / پنل اونر با تیک آبی؛ نسخه‌های قدیمی (حتی ۱.۰) مستقیم به آخرین نسخه آپدیت می‌شن. Download: [Warfront-v1.9.apk](https://github.com/hosseinxm57-beep/APK/releases/download/v1.9/Warfront-v1.9.apk). Installs over v1.8/v1.7/v1.6/v1.5/v1.0 as an in-app update.
+- **v2.0** (latest) — simple clean GUI, Persian by default (changeable in Settings), more Settings options; Start Game opens game modes (WWI, WWII, Achaemenid, Modern era, جنگ سرد (دوئل)); tapping a mode opens the normal OpenFront settings with that mode's options; long-press a mode for 5 seconds for its explanation; map shows only era flags (no country names), accurate terrain (green/desert/snow) with blue water, pretty Vazirmatn Persian font. / ظاهر ساده و تمیز، فارسی پیش‌فرض، تنظیمات بیشتر؛ شروع بازی گیم‌مودها را باز می‌کند؛ نگه داشتن ۵ ثانیه توضیح می‌دهد؛ روی نقشه فقط پرچم دوران، زمین واقعی و آب آبی، فونت وزیرمتن. Download: [Warfront-v2.0.apk](https://github.com/hosseinxm57-beep/APK/releases/download/v2.0/Warfront-v2.0.apk). Installs over older versions as an in-app update; old versions update directly to the latest.
+- **v1.9** — owner panel with blue tick; old versions (including v1.0) update directly to the latest version in-app. / پنل اونر با تیک آبی؛ نسخه‌های قدیمی (حتی ۱.۰) مستقیم به آخرین نسخه آپدیت می‌شن. Download: [Warfront-v1.9.apk](https://github.com/hosseinxm57-beep/APK/releases/download/v1.9/Warfront-v1.9.apk). Installs over v1.8/v1.7/v1.6/v1.5/v1.0 as an in-app update.
 - **v1.8** — username change is free/local, no store prompt; audit fixes (multiplayer version check, rotation, Bluetooth/WiFi cap); © Team BXR copyright notice. / تغییر نام کاربری رایگان شد، دیگه فروشگاه نمی‌خواد؛ رفع باگ‌ها؛ اطلاعیه کپی‌رایت تیم BXR. Download: [Warfront-v1.8.apk](https://github.com/hosseinxm57-beep/APK/releases/download/v1.8/Warfront-v1.8.apk). Installs over v1.7/v1.6/v1.5/v1.0 as an in-app update.
 - **v1.7** — simpler OpenFront-like GUI, background picture removed so text is easy to read, background is one plain soft colour (not too bright) in light and dark mode, stronger readable text, calmer buttons. Keeps v1.6 Check for Update + landscape buttons. / ظاهر ساده‌تر مثل OpenFront، عکس پس‌زمینه حذف شد تا نوشته‌ها خوانا بشن، پس‌زمینه ساده و ملایم و نه خیلی روشن، نوشته‌های خواناتر. دکمه چک آپدیت و افقی کردن نسخه ۱.۶ سر جاشه. Download: [Warfront-v1.7.apk](https://github.com/hosseinxm57-beep/APK/releases/download/v1.7/Warfront-v1.7.apk). Installs over v1.6/v1.5/v1.0 as an in-app update.
 - **v1.6** — Settings shows current version with a Check for Update button, plus a big make-landscape (horizontal) button. / تنظیمات نسخه فعلی و دکمه چک کردن آپدیت و دکمه بزرگ افقی کردن بازی. Download: [Warfront-v1.6.apk](https://github.com/hosseinxm57-beep/APK/releases/download/v1.6/Warfront-v1.6.apk). Installs over v1.5/v1.0 as an in-app update.
