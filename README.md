@@ -1,0 +1,108 @@
+# ⚔️ Warfront — وارفرانت
+
+<div dir="rtl">
+
+بازی استراتژیک اندرویدی وارفرانت؛ بر پایه‌ی OpenFront، با گیم‌مودهای تاریخی و بازی چندنفره‌ی محلی بدون اینترنت.
+
+</div>
+
+Warfront is an Android real-time strategy game based on [OpenFront](https://github.com/openfrontio/OpenFrontIO), extended with historically accurate game modes and offline local multiplayer over Bluetooth and WiFi — no internet needed.
+
+> 📱 **Android only** · Package: `com.hossein.xrmee_front` · Min Android: 6.0 (API 23)
+
+---
+
+## ✨ Features / امکانات
+
+### 🎮 Game modes / گیم‌مودها
+- **OpenFront (main mode)** — the original mode, untouched.
+- **WWI — جنگ جهانی اول** (1914, 56 controllers, era borders & flags)
+- **WWII — جنگ جهانی دوم** (1941, 66 controllers)
+- **Cold War duel — جنگ سرد** (1985, USA vs USSR)
+- **Achaemenid Empire — هخامنشی** (500 BCE, empire at its greatest extent)
+- **Modern era — دوران مدرن** (present day, 258 controllers, 9 nuclear states, atomic bombs)
+
+### 🗺️ Historical accuracy / دقت تاریخی
+- Era-accurate borders, flags, country names and starting assets (troops, gold, cities, factories, ports, fleets).
+- Pick your country on the era map, with a 5–10 second window to change your pick before the game starts.
+
+### 🔫 Weapons / سلاح‌ها
+- **12 weapon/item fields** in every era (expanded from 8), all filled.
+- Exact era weapon names in Persian and English, with realistic scaled damage, cost and production time.
+- Era-appropriate items only — no modern units in ancient modes. Artillery does not add population.
+
+### 👥 Local multiplayer / چندنفره محلی
+- Separate **«گیم‌مود چندنفره»** mode over **Bluetooth and WiFi**, fully offline.
+- Host picks era/map/mode; max players defaults to the number of countries, with an option to allow more.
+- In-game pairing, reconnect with backoff, latency-tolerant orders.
+
+### 🌙 Interface / ظاهر
+- Polished GUI, **dark / light / auto** theme.
+- Complete settings: appearance, sound, graphics quality, labels, map sensitivity, vibration, alerts.
+- Persian (فارسی) and English.
+
+### 🔄 In-app updates / آپدیت داخل برنامه
+- The app checks this repository's GitHub Releases and offers to download and install a newer APK when one is published.
+
+---
+
+## 📥 Install / نصب
+
+<div dir="rtl">
+
+۱. از بخش **Releases** همین ریپو، فایل APK آخرین نسخه را دانلود کنید.
+۲. روی گوشی اندرویدی نصبش کنید (اگر پرسید، اجازه‌ی نصب از این منبع را بدهید).
+۳. اگر نسخه‌ی قدیمی با امضای متفاوت نصب است، اول آن را حذف کنید، بعد نسخه‌ی جدید را نصب کنید.
+
+</div>
+
+1. Download the APK from this repo's **Releases** page.
+2. Install it on your Android phone (allow "install from this source" if asked).
+3. If an older build with a different signature is installed, uninstall it first.
+
+---
+
+## 🛠️ Build from source / ساخت از سورس
+
+Prerequisites: Node.js 24, npm 12, JDK 21, Android SDK 35.
+
+```bash
+# Web/game bundle
+npm run inst        # NOT npm install — uses npm ci --ignore-scripts
+npm run build       # production web build
+
+# Android APK (Gradle)
+cd android-app
+./gradlew assembleDebug
+```
+
+> ⚠️ Signing: `android-app/app/build.gradle` expects a private signing properties file (`~/.android/xrmee-front-signing.properties` or `$XRMEE_FRONT_SIGNING_PROPERTIES`). The keystore is **never** committed to this repo. Without the original key, a locally built APK will not update over an existing install — uninstall first.
+
+---
+
+## 📂 Project layout
+
+| Path | What |
+|---|---|
+| `src/` | Game client + core (TypeScript) |
+| `android-app/` | Android WebView wrapper, Bluetooth/WiFi local link, updater (Java) |
+| `resources/` | Maps, flags, languages, era data |
+| `tests/` | Unit tests |
+| `docs/` | Extra documentation |
+
+## 📜 License / مجوز
+
+Based on OpenFront: source code under **AGPL-3.0** (see [LICENSE](LICENSE)), assets under **CC BY-SA 4.0** (see [LICENSE-ASSETS](LICENSE-ASSETS)). Copyright notices of OpenFront and contributors are preserved. Distributed APKs offer the corresponding source.
+
+## 🚀 Releases
+
+- **v1.5** (latest) — simple OpenFront-style GUI, readable text, clean background, new icon, updates section, © Team BXR. Download: [Warfront-v1.5.apk](https://github.com/hosseinxm57-beep/APK/releases/download/v1.5/Warfront-v1.5.apk). Installs over v1.0; v1.0 shows it as an in-app update.
+- **v1.0** — first Warfront release: historical eras, modern mode, 12 weapon fields, dark mode + full settings, separate Bluetooth/WiFi multiplayer mode, in-app GitHub update check.
+
+---
+
+<div align="center">
+
+**© Team BXR — تیم BXR**
+
+</div>
