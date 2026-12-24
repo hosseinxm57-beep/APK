@@ -28,6 +28,16 @@ Warfront is an Android real-time strategy game based on [OpenFront](https://gith
 - **Anonymous member 1** — anonymous
 - **Anonymous member 2** — anonymous
 
+## 📖 About the project / درباره پروژه
+
+<div dir="rtl">
+
+این پروژه حدود دو روز پیش (اواخر دسامبر ۲۰۲۶) شروع شد. اوپن‌فرونت یه سری چیزها رو نداشت، پس تیم BXR اون‌ها رو اضافه کرد و وارفرانت خودش رو ساخت.
+
+</div>
+
+This project started about two days ago (late December 2026). OpenFront was missing some things, so Team BXR added them and built its own Warfront.
+
 ---
 
 ## ✨ Features / امکانات
