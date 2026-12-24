@@ -1,9 +1,9 @@
 {
-  "latestVersion": "1.7",
-  "latestVersionCode": 170,
-  "apkUrl": "https://github.com/hosseinxm57-beep/APK/releases/download/v1.7/Warfront-v1.7.apk",
-  "sha256": "522463974560e07adfd15cc4f36605e641fe5562e3d155bef7279e6db8ec5914",
-  "size": 204647653,
-  "releaseUrl": "https://github.com/hosseinxm57-beep/APK/releases/tag/v1.7",
-  "notes": "Warfront 1.7: simpler OpenFront-like GUI, background picture removed so text is easy to read, plain soft background (not too bright) in light and dark mode, stronger readable text. Keeps Check for Update and landscape buttons. / وارفرانت ۱.۷: ظاهر ساده‌تر مثل OpenFront، عکس پس‌زمینه حذف شد تا نوشته‌ها خوانا بشن، پس‌زمینه ساده و ملایم و نه خیلی روشن. تیم BXR."
+  "latestVersion": "1.8",
+  "latestVersionCode": 180,
+  "apkUrl": "https://github.com/hosseinxm57-beep/APK/releases/download/v1.8/Warfront-v1.8.apk",
+  "sha256": "db8b1468fd5093848c7f3e3e8ad2590a7659274ec12bff8cd3b72cd79506bfc0",
+  "size": 204660020,
+  "releaseUrl": "https://github.com/hosseinxm57-beep/APK/releases/tag/v1.8",
+  "notes": "Warfront 1.8: username change free/local, no store. Audit fixes. / وارفرانت ۱.۸: تغییر نام رایگان شد. تیم BXR."
 }
