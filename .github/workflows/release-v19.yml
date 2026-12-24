@@ -1,0 +1,29 @@
+name: Create Release v1.9
+
+on:
+  push:
+    paths:
+      - '.github/workflows/release-v19.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download APK
+        run: |
+          curl -L --fail --retry 3 -o Warfront-v1.9.apk "https://filebin.net/warfront19x1798102864/Warfront-v1.9.bin"
+          ls -lh Warfront-v1.9.apk
+          echo "66f9f4b9f387f559377f58ce533db07cb17f7a18ba48b4c71c8e8f8bbdff9ffe  Warfront-v1.9.apk" | sha256sum -c -
+      - name: Create GitHub Release v1.9
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v1.9
+          name: Warfront v1.9
+          body: |
+            نسخه 1.9 وارفرانت — سازنده: حسین ایکسارمی (Hossein xrmee) — تیم BXR
+            SHA-256: 66f9f4b9f387f559377f58ce533db07cb17f7a18ba48b4c71c8e8f8bbdff9ffe
+          files: Warfront-v1.9.apk
