@@ -1,0 +1,30 @@
+name: Release Warfront v1.7
+
+on:
+  push:
+    paths:
+      - ".github/workflows/release-v17.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download and verify APK
+        run: |
+          curl -L --fail --retry 5 --retry-delay 5 -o Warfront-v1.7.apk "https://filebin.net/warfront17x1798100428/Warfront-v1.7.bin"
+          echo "522463974560e07adfd15cc4f36605e641fe5562e3d155bef7279e6db8ec5914  Warfront-v1.7.apk" | sha256sum -c -
+          ls -lh Warfront-v1.7.apk
+          file Warfront-v1.7.apk
+
+      - name: Create GitHub release v1.7
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release create v1.7 Warfront-v1.7.apk \
+            --repo "${{ github.repository }}" \
+            --title "Warfront v1.7" \
+            --notes "Warfront v1.7 Android APK. SHA-256: 522463974560e07adfd15cc4f36605e641fe5562e3d155bef7279e6db8ec5914"
