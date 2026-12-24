@@ -1,9 +1,9 @@
 {
-  "latestVersion": "1.6",
-  "latestVersionCode": 160,
-  "apkUrl": "https://github.com/hosseinxm57-beep/APK/releases/download/v1.6/Warfront-v1.6.apk",
-  "sha256": "e5a1952def2f98571f9bc733de5796698200780d4cba7263c588a6aeb7493159",
-  "size": 204647575,
-  "releaseUrl": "https://github.com/hosseinxm57-beep/APK/releases/tag/v1.6",
-  "notes": "Warfront 1.6: Settings shows current version with a Check for Update button, plus a big make-landscape button. / وارفرانت ۱.۶: تو تنظیمات نسخه فعلی و دکمه چک کردن آپدیت اومد، با دکمه بزرگ افقی کردن بازی. تیم BXR."
+  "latestVersion": "1.7",
+  "latestVersionCode": 170,
+  "apkUrl": "https://github.com/hosseinxm57-beep/APK/releases/download/v1.7/Warfront-v1.7.apk",
+  "sha256": "522463974560e07adfd15cc4f36605e641fe5562e3d155bef7279e6db8ec5914",
+  "size": 204647653,
+  "releaseUrl": "https://github.com/hosseinxm57-beep/APK/releases/tag/v1.7",
+  "notes": "Warfront 1.7: simpler OpenFront-like GUI, background picture removed so text is easy to read, plain soft background (not too bright) in light and dark mode, stronger readable text. Keeps Check for Update and landscape buttons. / وارفرانت ۱.۷: ظاهر ساده‌تر مثل OpenFront، عکس پس‌زمینه حذف شد تا نوشته‌ها خوانا بشن، پس‌زمینه ساده و ملایم و نه خیلی روشن. تیم BXR."
 }
