@@ -1,9 +1,9 @@
 {
-  "latestVersion": "2.0",
-  "latestVersionCode": 200,
-  "apkUrl": "https://github.com/hosseinxm57-beep/APK/releases/download/v2.0/Warfront-v2.0.apk",
-  "sha256": "092c54170c1734d2da05448353a9dfe5a394edf0b3fd6797a6fb20c0299b0ec0",
-  "size": 182865181,
-  "releaseUrl": "https://github.com/hosseinxm57-beep/APK/releases/tag/v2.0",
-  "notes": "Warfront 2.0: map shows only era flags (no country names), accurate terrain colours (green/desert/snow) with blue water, pretty Vazirmatn Persian font, جنگ سرد (دوئل), دوران مدرن."
+  "latestVersion": "2.1",
+  "latestVersionCode": 210,
+  "apkUrl": "https://github.com/hosseinxm57-beep/APK/releases/download/v2.1/Warfront-v2.1.apk",
+  "sha256": "19f15092cd6ee8b1fbd3b9032caa9a5dd44413757cb777d2315f7e4699a5a0b1",
+  "size": 223941718,
+  "releaseUrl": "https://github.com/hosseinxm57-beep/APK/releases/tag/v2.1",
+  "notes": "Warfront 2.1: colourful bigger era flags, old-era look with year, 5s long-press item explanation with damage + attack button (drone), hint below Team BXR, Persian RTL fixed (logical text, Vazirmatn), ancient flags not modern, WebView splash/watchdog retry instead of black screen, ads removed completely (ad pictures and ad code deleted) and game lighter."
 }
