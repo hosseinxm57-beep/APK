@@ -69,7 +69,7 @@ What we are proudest of is the realism — we made Warfront very close to realit
 - In-game pairing, reconnect with backoff, latency-tolerant orders.
 
 ### 🌙 Interface / ظاهر
-- Polished GUI, **dark / light / auto** theme.
+- Simple OpenFront-like GUI: one plain, soft background colour (no background picture behind text, light theme is not bright white), readable text, **dark / light / auto** theme.
 - Complete settings: appearance, sound, graphics quality, labels, map sensitivity, vibration, alerts.
 - Persian (فارسی) and English.
 
@@ -128,7 +128,8 @@ Based on OpenFront: source code under **AGPL-3.0** (see [LICENSE](LICENSE)), ass
 
 ## 🚀 Releases
 
-- **v1.6** (latest) — Settings shows current version with a Check for Update button, plus a big make-landscape (horizontal) button. / تنظیمات نسخه فعلی و دکمه چک کردن آپدیت و دکمه بزرگ افقی کردن بازی. Download: [Warfront-v1.6.apk](https://github.com/hosseinxm57-beep/APK/releases/download/v1.6/Warfront-v1.6.apk). Installs over v1.5/v1.0 as an in-app update.
+- **v1.7** (latest) — simpler OpenFront-like GUI, background picture removed so text is easy to read, background is one plain soft colour (not too bright) in light and dark mode, stronger readable text, calmer buttons. Keeps v1.6 Check for Update + landscape buttons. / ظاهر ساده‌تر مثل OpenFront، عکس پس‌زمینه حذف شد تا نوشته‌ها خوانا بشن، پس‌زمینه ساده و ملایم و نه خیلی روشن، نوشته‌های خواناتر. دکمه چک آپدیت و افقی کردن نسخه ۱.۶ سر جاشه. Download: [Warfront-v1.7.apk](https://github.com/hosseinxm57-beep/APK/releases/download/v1.7/Warfront-v1.7.apk). Installs over v1.6/v1.5/v1.0 as an in-app update.
+- **v1.6** — Settings shows current version with a Check for Update button, plus a big make-landscape (horizontal) button. / تنظیمات نسخه فعلی و دکمه چک کردن آپدیت و دکمه بزرگ افقی کردن بازی. Download: [Warfront-v1.6.apk](https://github.com/hosseinxm57-beep/APK/releases/download/v1.6/Warfront-v1.6.apk). Installs over v1.5/v1.0 as an in-app update.
 - **v1.5** — simple OpenFront-style GUI, readable text, clean background, new icon, updates section, © Team BXR. Download: [Warfront-v1.5.apk](https://github.com/hosseinxm57-beep/APK/releases/download/v1.5/Warfront-v1.5.apk). Installs over v1.0; v1.0 shows it as an in-app update.
 - **v1.0** — first Warfront release: historical eras, modern mode, 12 weapon fields, dark mode + full settings, separate Bluetooth/WiFi multiplayer mode, in-app GitHub update check.
 
