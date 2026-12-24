@@ -1,9 +1,9 @@
 {
-  "latestVersion": "1.8",
-  "latestVersionCode": 180,
-  "apkUrl": "https://github.com/hosseinxm57-beep/APK/releases/download/v1.8/Warfront-v1.8.apk",
-  "sha256": "db8b1468fd5093848c7f3e3e8ad2590a7659274ec12bff8cd3b72cd79506bfc0",
-  "size": 204660020,
-  "releaseUrl": "https://github.com/hosseinxm57-beep/APK/releases/tag/v1.8",
-  "notes": "Warfront 1.8: username change free/local, no store. Audit fixes. / وارفرانت ۱.۸: تغییر نام رایگان شد. تیم BXR."
+  "latestVersion": "1.9",
+  "latestVersionCode": 190,
+  "apkUrl": "https://github.com/hosseinxm57-beep/APK/releases/download/v1.9/Warfront-v1.9.apk",
+  "sha256": "66f9f4b9f387f559377f58ce533db07cb17f7a18ba48b4c71c8e8f8bbdff9ffe",
+  "size": 221041642,
+  "releaseUrl": "https://github.com/hosseinxm57-beep/APK/releases/tag/v1.9",
+  "notes": "Warfront 1.9 owner panel. Old versions update directly to latest."
 }
