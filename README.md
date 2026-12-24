@@ -14,13 +14,19 @@ Warfront is an Android real-time strategy game based on [OpenFront](https://gith
 
 <div dir="rtl">
 
-- **سازنده:** حسین ایکسارمی (Hossein xrmee)
-- **تیم BXR:** یک تیم سه‌نفره است.
+**تیم BXR** یک تیم سه‌نفره است:
+
+- **حسین ایکسارمی (Hossein xrmee)** — برنامه‌نویس کل پروژه
+- **عضو ناشناس ۱** — ناشناس
+- **عضو ناشناس ۲** — ناشناس
 
 </div>
 
-- **Creator:** Hossein xrmee (حسین ایکسارمی)
-- **Team BXR:** a 3-person team.
+**Team BXR** is a 3-person team:
+
+- **Hossein xrmee (حسین ایکسارمی)** — programmer of the whole project
+- **Anonymous member 1** — anonymous
+- **Anonymous member 2** — anonymous
 
 ---
 
@@ -116,6 +122,6 @@ Based on OpenFront: source code under **AGPL-3.0** (see [LICENSE](LICENSE)), ass
 <div align="center">
 
 **© Team BXR — تیم BXR (تیم سه‌نفره / 3-person team)**  
-**Creator / سازنده: Hossein xrmee — حسین ایکسارمی**
+**Hossein xrmee — حسین ایکسارمی (برنامه‌نویس کل پروژه / programmer of the whole project) + ۲ عضو ناشناس / 2 anonymous members**
 
 </div>
