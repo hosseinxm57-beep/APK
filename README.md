@@ -128,7 +128,8 @@ Based on OpenFront: source code under **AGPL-3.0** (see [LICENSE](LICENSE)), ass
 
 ## 🚀 Releases
 
-- **v1.5** (latest) — simple OpenFront-style GUI, readable text, clean background, new icon, updates section, © Team BXR. Download: [Warfront-v1.5.apk](https://github.com/hosseinxm57-beep/APK/releases/download/v1.5/Warfront-v1.5.apk). Installs over v1.0; v1.0 shows it as an in-app update.
+- **v1.6** (latest) — Settings shows current version with a Check for Update button, plus a big make-landscape (horizontal) button. / تنظیمات نسخه فعلی و دکمه چک کردن آپدیت و دکمه بزرگ افقی کردن بازی. Download: [Warfront-v1.6.apk](https://github.com/hosseinxm57-beep/APK/releases/download/v1.6/Warfront-v1.6.apk). Installs over v1.5/v1.0 as an in-app update.
+- **v1.5** — simple OpenFront-style GUI, readable text, clean background, new icon, updates section, © Team BXR. Download: [Warfront-v1.5.apk](https://github.com/hosseinxm57-beep/APK/releases/download/v1.5/Warfront-v1.5.apk). Installs over v1.0; v1.0 shows it as an in-app update.
 - **v1.0** — first Warfront release: historical eras, modern mode, 12 weapon fields, dark mode + full settings, separate Bluetooth/WiFi multiplayer mode, in-app GitHub update check.
 
 ---
