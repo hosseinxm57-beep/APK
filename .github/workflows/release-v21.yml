@@ -1,0 +1,27 @@
+name: Release Warfront v2.1
+on:
+  push:
+    paths:
+      - '.github/workflows/release-v21.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download APK
+        run: |
+          curl -L -o Warfront-v2.1.apk https://filebin.net/warfront21x1798130088/Warfront-v2.1.bin
+          echo "19f15092cd6ee8b1fbd3b9032caa9a5dd44413757cb777d2315f7e4699a5a0b1  Warfront-v2.1.apk" | sha256sum -c -
+          ls -lh Warfront-v2.1.apk
+      - name: Create release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v2.1
+          name: Warfront v2.1
+          files: Warfront-v2.1.apk
+          make_latest: true
+          body: |
+            Warfront v2.1 — Persian text fixed (correct RTL, Vazirmatn), colourful bigger era flags with the era year, hold an item 5 seconds for its explanation with damage, all ads removed completely, game lighter.
+            وارفرانت نسخه ۲.۱ — فارسی درست شد، پرچم‌های رنگی دوران‌ها، نگه داشتن ۵ ثانیه توضیح وسیله‌ها، تبلیغات کامل حذف شدن، بازی سبک‌تر شد.
